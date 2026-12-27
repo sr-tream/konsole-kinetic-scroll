@@ -1,0 +1,8 @@
+build/
+konsole-src/
+
+# makepkg artifacts
+/pkg/
+/konsole-kinetic-scroll/
+*.pkg.tar.*
+*.log

@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Id": "konsole_kineticscrollplugin",
+        "Name": "Kinetic Scrolling",
+        "Description": "Keeps scrolling with inertia after the fingers leave the touchpad.",
+        "Authors": [
+            { "Name": "sr_team", "Email": "sr_team@sr.team" }
+        ],
+        "License": "MIT",
+        "Version": "@KONSOLE_VERSION@",
+        "EnabledByDefault": true,
+        "Category": "Utilities"
+    }
+}
